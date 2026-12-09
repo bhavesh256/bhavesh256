@@ -16,70 +16,6 @@ I’m building a strong foundation in problem-solving and core CS principles, le
 Real understanding begins when you question everything and start from the ground up.
 ```
 
-<h2 align="center">Languages</h2>
-
-<div align="center">
-  
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=C&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=C%2B%2B&logoColor=1E90FF)
-
-
-
-</div>
-
-<h2 align="center">Problem Solving</h2>
-
-<div align="center">
-Continuously improving problem-solving skills through DSA practice and logical thinking.
-
-<br />
-
-![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)
-![HackerRank](https://img.shields.io/badge/HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=2EC866)
-![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0d1117?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46)
-</div>
-
-<h2 align="center">Frameworks & Libraries</h2>
-
-<div align="center">
-Building end-to-end applications with a focus on scalability and clean architecture, turning ideas into real-world products through hands-on learning.
-
-<br/>
-
-![HTML](https://img.shields.io/badge/HTML-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-0d1117?style=for-the-badge&logo=css3&logoColor=58a6ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=F63366)
-![MySQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=white)
-
-
-
-
-
-<h2 align="center">Artificial Intelligence & Machine Learning</h2>
-
-<div align="center">
-Exploring <strong>model building</strong>, <strong>data preprocessing</strong>, and <strong>optimization</strong>, with a focus on how models learn and perform in real-world scenarios.
-
-<br />
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
-![Seaborn](https://img.shields.io/badge/Seaborn-0d1117?style=for-the-badge&logo=seaborn&logoColor=150458)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0d1117?style=for-the-badge&logo=Matplotlib&logoColor=white)
-![ML](https://img.shields.io/badge/Machine%20Learning-0d1117?style=for-the-badge&logo=tensorflow&logoColor=58a6ff)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-0d1117?style=for-the-badge&logo=jupyter&logoColor=white)
-
-</div>
-
-
 <h2 align="center">Stats</h2>
 
 <div align="center">
@@ -87,9 +23,10 @@ Exploring <strong>model building</strong>, <strong>data preprocessing</strong>, 
 A snapshot of my coding journey and consistency.
 <br/>
 
-<img height="160" width="100%" src="https://streak-stats.demolab.com/?user=bhavesh256&theme=transparent&hide_border=true" />
-<img height="160" width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bhavesh256&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
-<img height="160" width="100%" src="https://github-readme-stats.shion.dev/api?username=bhavesh256&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+<img height="160" src="https://streak-stats.demolab.com/?user=bhavesh256&theme=transparent&hide_border=true" />
+<img height="160" src="https://github-readme-stats.shion.dev/api?username=bhavesh256&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
+<!-- <img height="160" width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bhavesh256&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" /> -->
+
 
 </div>
 

@@ -15,10 +15,11 @@
 * **Currently Reading:** *Sapiens* by *Yuval Noah Harari*
 
 **Online Handles:** `@bhavesh256`
-> **Why `256`?**  
-> • `2⁸` states in a byte (`0x00`–`0xFF`).  
-> • The integer overflow level that broke *Pac-Man*.  
-> • The vertical screen-wrap glitch in *Super Mario Bros.*
+
+**Why `256`?**  
+• `2⁸` states in a byte (`0x00`–`0xFF`).  
+• The integer overflow level that broke *Pac-Man*.  
+• The vertical screen-wrap glitch in *Super Mario Bros.*
 
 <br/>
 

@@ -1,7 +1,8 @@
 <div align="center">
+  <pre>Hello    नमस्ते    Bonjour    こんにちは    Hola    你好    કેમ છો?</pre>
   <img src="./assets/output.gif" width="100%" alt="Coding Banner" />
   
-  <pre>Hello    नमस्ते    Bonjour    こんにちは    Hola    你好    કેમ છો?</pre>
+  
   <a href="https://github.com/bhavesh256">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&width=520&lines=Knock+knock%2C+who's+there%3F;Hey%2C+Bhavesh+here!" alt="Knock knock, who's there? Hey, Bhavesh here!" />
 </a>  

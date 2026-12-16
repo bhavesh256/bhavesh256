@@ -29,6 +29,8 @@
 Real understanding begins when you question everything and start from the ground up.
 ```
 
+![Profile views](https://komarev.com/ghpvc/?username=bhavesh256)
+
 <h2 align="center">Stats</h2>
 
 <div align="center">
@@ -51,3 +53,6 @@ Real understanding begins when you question everything and start from the ground
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="GitHub" />
   </a>
 </div>
+
+
+

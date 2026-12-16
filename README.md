@@ -10,7 +10,7 @@
 
 <h2 align="center">whoami</h2>
 
-* **Exploring:** Backend Systems (mostly **Go**), and **Machine Learning**
+* **Exploring:** Backend Systems, and **Machine Learning**
 * **Core Fundamentals:** **Data Structures & Algorithms**, **Object-Oriented Programming**, and understanding systems under the hood
 * **Philosophy:** Build to understand — real mastery comes from breaking things down, shipping real code, and learning by doing
 * **Currently Reading:** *Sapiens* by *Yuval Noah Harari*
